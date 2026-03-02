@@ -1,4 +1,4 @@
-import streamlit st
+import streamlit as st
 st.set_page_config(page_title="Kartoline per 7 Mars")
 st.subheader("Nje kartoline per ju")
 urimi_per_mesuesit={
@@ -35,3 +35,4 @@ if st.button("Shfaq urimin"):
             <p>Shkolla 22 tetori </p>
             </div>
             """,unsafe_allow_html=True)
+
