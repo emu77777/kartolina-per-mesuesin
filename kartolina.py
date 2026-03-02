@@ -30,9 +30,10 @@ if st.button("Shfaq urimin"):
             ">
             
             <h4>GEZUAR FESTEN!</h4> <br>
-            <p>{urim personal} </p> <br>
+            <p> {urim personal} </p> <br>
             <p>Me dashuri nga klubi i kodimit</p>
             <p>Shkolla 22 tetori </p>
             </div>
             """,unsafe_allow_html=True)
+
 
